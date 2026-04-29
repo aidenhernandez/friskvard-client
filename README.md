@@ -14,7 +14,7 @@ The frontend for the wellness provider directory — a React + TypeScript app th
 ## Prerequisites
 
 - Node.js v18+
-- The backend API server running on `http://localhost:3001` (see the server README)
+- The backend API server forked and running on `http://localhost:3001` — fork it from [aidenhernandez/friskvard-server](https://github.com/aidenhernandez/friskvard-server) and follow its README to get it running before starting the client
 
 ## Setup
 
